@@ -8,7 +8,7 @@ Works without root. Designed for flexibility, precision, and convenience.
 
 ## Get FGPS
 
-[**Google Play**](https://play.google.com/store/apps/details?id=com.igork.fakegps) · [**Uptodown**](https://fake-gps-fgps.en.uptodown.com/android) · [**Official Website**](https://fgps-app.web.app/)
+[**Google Play**](https://play.google.com/store/apps/details?id=com.igork.fakegps) · [**Uptodown**](https://fake-gps-fgps.en.uptodown.com/android) · [**Telegram**](https://t.me/fgps_android)
 
 ## Features
 
@@ -27,14 +27,18 @@ FGPS works on Android 8.0 and newer without root access. Simply enable Developer
 
 APK builds, version history, and release notes are available in [GitHub Releases](https://github.com/IgorK-apps/fgps/releases).
 
+## Official Website
+
+Visit the [official FGPS website](https://fgps-app.web.app/) for more information about the app.
+
 ## Community & Support
 
-Follow FGPS news, updates, and announcements on Telegram.
+Follow FGPS news, updates, and announcements on Telegram. You can also download the app directly from the channel.
 
 [**Join FGPS on Telegram**](https://t.me/fgps_android)
 
 ---
 
-**FGPS** — Your location. Your control.
+**FGPS** - Your location. Your control.
 
 [Official Website](https://fgps-app.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.igork.fakegps) · [Uptodown](https://fake-gps-fgps.en.uptodown.com/android) · [Telegram](https://t.me/fgps_android) · [GitHub Releases](https://github.com/IgorK-apps/fgps/releases)
