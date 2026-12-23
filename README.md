@@ -29,7 +29,7 @@ APK builds, version history, and release notes are available in [GitHub Releases
 
 ## Official Website
 
-Visit the [official FGPS website](https://fgps-app.web.app/) for more information about the app.
+Visit the [official FGPS website](https://fgps.site/) for more information about the app.
 
 ## Community & Support
 
@@ -41,4 +41,4 @@ Follow FGPS news, updates, and announcements on Telegram. You can also download 
 
 **FGPS** - Your location. Your control.
 
-[Official Website](https://fgps-app.web.app/) · [Google Play](https://play.google.com/store/apps/details?id=com.igork.fakegps) · [Uptodown](https://fake-gps-fgps.en.uptodown.com/android) · [Telegram](https://t.me/fgps_android) · [GitHub Releases](https://github.com/IgorK-apps/fgps/releases)
+[Official Website](https://fgps.site/) · [Google Play](https://play.google.com/store/apps/details?id=com.igork.fakegps) · [Uptodown](https://fake-gps-fgps.en.uptodown.com/android) · [Telegram](https://t.me/fgps_android) · [GitHub Releases](https://github.com/IgorK-apps/fgps/releases)
